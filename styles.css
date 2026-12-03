@@ -196,6 +196,12 @@ h3{font-size:22px;line-height:1.2;letter-spacing:-.015em}
 .receipt .total span{font-size:15px;color:rgba(255,255,255,.65)}
 .receipt .total b{font-weight:600;font-size:clamp(56px,5vw,84px);letter-spacing:-.05em;line-height:1}
 .receipt .total b sup{font-size:.38em;position:relative;top:-1em;margin-right:4px;font-weight:500}
+.receipt .amounts-head{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid rgba(255,255,255,.35);margin-top:12px;padding:22px 0 14px;font-size:15px;color:rgba(255,255,255,.65)}
+.receipt .amounts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.receipt .amt{display:flex;align-items:center;justify-content:center;height:76px;border-radius:14px;background:#fff;color:var(--ink);font-weight:600;font-size:clamp(30px,2.6vw,38px);letter-spacing:-.04em;text-decoration:none;transition:background var(--t),transform var(--t)}
+.receipt .amt sup{font-size:.5em;position:relative;top:-.45em;margin-right:2px;font-weight:500}
+.receipt .amt:hover{background:#E9E9EC}
+.receipt .amt:active{transform:scale(.98)}
 .receipt .btn{background:#fff;color:var(--ink)}
 .receipt .btn:hover{background:#E9E9EC}
 .receipt .fine{margin-top:18px;color:rgba(255,255,255,.6)}
@@ -256,6 +262,8 @@ h3{font-size:22px;line-height:1.2;letter-spacing:-.015em}
 .sticky .p{font-size:13px;color:var(--muted);line-height:1.3}
 .sticky .p b{font-size:22px;color:var(--ink);font-weight:600;margin-right:6px;vertical-align:-2px;letter-spacing:-.03em}
 .sticky .btn{height:48px;padding:0 16px 0 18px;font-size:15px;gap:12px}
+.sticky{transition:transform .25s ease}
+.sticky.off{transform:translateY(110%)}
 @media(min-width:900px){.sticky{display:none}}
 
 /* Thank-you page */

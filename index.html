@@ -2,10 +2,11 @@
 <!--
   GOLDEN TOOL — SALES PAGE
   Values to edit before launch (search & replace across index.html and thank-you/index.html):
-    CHECKOUT URL   https://www.checkout-ds24.com/product/772944   (every CTA; Digistore24 order form, product 772944 — same id as the promo script before </body>)
+    CHECKOUT URL   https://www.checkout-ds24.com/product/772944?plan=<plan id>&hide_plans   (the four amount buttons in #price; every other CTA scrolls to #price)
+                   plan ids: $27 1576043 · $47 1591864 · $77 1591865 · $100 1591866 (Digistore24 payment plans of product 772944)
     APP URL        https://app.thegoldentool.us/           (thank-you page "Open Golden Tool")
     SUPPORT EMAIL  office@nevian.io
-    PRICE          $37 one-time · 12 months of access included
+    PRICE          buyer picks $27, $47, $77 or $100, one-time, same product · 12 months of access included
     GUARANTEE      60-day money-back
     COMPANY        Nevian Enterprise LLC · 525 Randall Ave, Ste 100-865, Cheyenne, WY 82001, United States
     OG URL         https://thegoldentool.us/                            (og:url / og:image absolute base)
@@ -15,11 +16,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Golden Tool — Know exactly where your money goes</title>
-<meta name="description" content="Golden Tool is a calm monthly spending tracker. Set a limit, log every expense in 5 seconds, and see what's safe to spend today. $37 one-time, 60-day money-back guarantee.">
+<meta name="description" content="Golden Tool is a calm monthly spending tracker. Set a limit, log every expense in 5 seconds, and see what's safe to spend today. From $27 one-time, 60-day money-back guarantee.">
 <meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Golden Tool — Know exactly where your money goes">
-<meta property="og:description" content="Set a monthly limit, log expenses in 5 seconds, see what's safe to spend today. Works on phone and computer. $37 one-time.">
+<meta property="og:description" content="Set a monthly limit, log expenses in 5 seconds, see what's safe to spend today. Works on phone and computer. From $27 one-time.">
 <meta property="og:image" content="https://thegoldentool.us/assets/logo-1024.png">
 <meta property="og:url" content="https://thegoldentool.us/">
 <meta name="twitter:card" content="summary">
@@ -34,7 +35,7 @@
     <a class="brand" href="./"><img src="assets/logo.png" alt="" width="28" height="28">Golden Tool</a>
     <div class="hd-right">
       <span class="pill"><b>60-day</b> money-back guarantee</span>
-      <a class="btn btn-sm" href="https://www.checkout-ds24.com/product/772944">Get Golden Tool</a>
+      <a class="btn btn-sm" href="#price">Get Golden Tool</a>
     </div>
   </div>
 </header>
@@ -46,8 +47,8 @@
     <span class="eyebrow">Monthly spending control</span>
     <h1>Know exactly <em>where</em> your money goes.</h1>
     <p class="lede">Set one monthly limit. Log each expense in about five seconds. Golden Tool shows your pace, what's safe to spend today, and where the rest went.</p>
-    <a class="btn" href="https://www.checkout-ds24.com/product/772944">Get Golden Tool — $37</a>
-    <p class="price-line"><b>$37 one-time</b><span class="dot"></span>12 months of access<span class="dot"></span>60-day money-back guarantee</p>
+    <a class="btn" href="#price">Get Golden Tool — from $27</a>
+    <p class="price-line"><b>From $27, one-time</b><span class="dot"></span>12 months of access<span class="dot"></span>60-day money-back guarantee</p>
     <p class="trust-line">Works on iPhone, Android and desktop. Instant access after checkout.</p>
   </div>
   <div class="hero-shots">
@@ -171,19 +172,23 @@
     <div>
       <span class="kicker">The price</span>
       <h2>One payment. No subscription.</h2>
-      <p class="lede">You pay once and use Golden Tool for the next twelve months on every device you sign in to.</p>
+      <p class="lede">You pay once and use Golden Tool for the next twelve months on every device you sign in to. Every amount gets you the same Golden Tool: choose the one that feels right to you.</p>
     </div>
     <div class="receipt">
       <div class="head"><b>Golden Tool</b><span>Digital product · nothing is shipped</span></div>
       <dl>
-        <div><dt>Golden Tool</dt><dd>$37</dd></div>
         <div><dt>Access</dt><dd>12 months included</dd></div>
         <div><dt>Guarantee</dt><dd>60 days, money back</dd></div>
         <div><dt>Payment</dt><dd>one time, secure checkout</dd></div>
       </dl>
-      <div class="total"><span>Total, one-time</span><b><sup>$</sup>37</b></div>
-      <a class="btn btn-block" href="https://www.checkout-ds24.com/product/772944">Get Golden Tool — $37 one&#8209;time</a>
-      <p class="fine">Secure checkout. Instant access. 60-day money-back guarantee.</p>
+      <div class="amounts-head"><span>Choose your amount</span><span>one-time</span></div>
+      <div class="amounts">
+        <a class="amt" href="https://www.checkout-ds24.com/product/772944?plan=1576043&amp;hide_plans"><sup>$</sup>27</a>
+        <a class="amt" href="https://www.checkout-ds24.com/product/772944?plan=1591864&amp;hide_plans"><sup>$</sup>47</a>
+        <a class="amt" href="https://www.checkout-ds24.com/product/772944?plan=1591865&amp;hide_plans"><sup>$</sup>77</a>
+        <a class="amt" href="https://www.checkout-ds24.com/product/772944?plan=1591866&amp;hide_plans"><sup>$</sup>100</a>
+      </div>
+      <p class="fine">Same Golden Tool at every amount. Secure checkout, instant access, 60-day money-back guarantee.</p>
     </div>
   </div>
 </section>
@@ -266,9 +271,12 @@
 </footer>
 
 <div class="sticky">
-  <div class="p"><b>$37</b>one-time</div>
-  <a class="btn" href="https://www.checkout-ds24.com/product/772944">Get Golden Tool</a>
+  <div class="p"><b>From $27</b>one-time</div>
+  <a class="btn" href="#price">Get Golden Tool</a>
 </div>
+
+<script>/* the bar only points to #price: out of the way while the amounts are on screen */
+new IntersectionObserver(([e]) => document.querySelector('.sticky').classList.toggle('off', e.isIntersecting)).observe(document.getElementById('price'))</script>
 
 <!-- Digistore24 promo pixel (Digital Storm): carries the affiliate/campaign on every checkout link -->
 <script src="https://www.digistore24-scripts.com/service/digistore.js"></script>
