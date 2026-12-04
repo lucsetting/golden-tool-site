@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- upsell router: sid5=Face (Facebook) buyers -> Sacred Test; everyone else stays white -->
+<script>(function(){try{var BLACK="https://thesacredtest.com/up3";var qs=location.search||"";var sp=new URLSearchParams(qs);var oid=sp.get("order_id")||sp.get("orderid")||sp.get("oid");if(!oid)return;var de=document.documentElement;de.style.visibility="hidden";var done=false,show=function(){if(done)return;done=true;de.style.visibility="";};var t=setTimeout(show,3500);fetch("https://goldentool-upsell-router.lucasbvmachado.workers.dev/?order_id="+encodeURIComponent(oid),{cache:"no-store"}).then(function(r){return r.json();}).then(function(d){clearTimeout(t);if(d&&d.v==="black"){location.replace(BLACK+qs);}else{show();}}).catch(function(){clearTimeout(t);show();});}catch(e){try{document.documentElement.style.visibility="";}catch(_){}}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Golden Vision — add it to your order · Golden Tool</title>
 <meta name="description" content="Add Golden Vision to your Golden Tool order.">
